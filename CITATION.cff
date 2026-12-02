@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper."
 title: "Sacked: Sex, Fraud, and the Fate of Firms That Fire Their Founder CEO — replication package"
-version: "1.2"
-date-released: 2026-12-02
+version: "1.2.2"
+date-released: 2026-12-03
 repository-code: "https://github.com/vastdreams/founder-ceo-replication"
 authors:
   - family-names: Sehgal

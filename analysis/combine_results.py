@@ -1972,7 +1972,7 @@ def growth_exhibit():
         "hired",
         "founder_vs_hired",
         "9",
-        "Growth around a founder dismissal: against the industry, revenue growth to year +3 slows; against the competitor, no change is detectable",
+        "Growth around a founder dismissal, to fiscal years +3 and +5: revenue growth slows against the industry but not against the closest competitor",
         "Founders",
         "Hired CEOs",
     )
@@ -1981,7 +1981,7 @@ def growth_exhibit():
         "nonscandal",
         "scandal_vs_nonscandal",
         "10",
-        "Growth after a scandal dismissal is not detectably weaker than after other dismissals",
+        "Growth after a scandal dismissal against growth after other dismissals, to fiscal years +3 and +5",
         "Personal scandals",
         "Other dismissals",
     )
@@ -5527,7 +5527,7 @@ def lh_tables():
         rows.append(row)
     tabs.append(
         table(
-            "Table 3. No benchmark shows a detectable gap at stable founder firms one to five years after the announcement",
+            "Table 3. Median return gap of founder firms to each benchmark, one to five years after the announcement",
             ["Benchmark", "1 year", "2 years", "3 years", "5 years", "N, 5 years"],
             rows,
             [i for i in ids if i in SRC[FH]],
@@ -5617,7 +5617,7 @@ def lh_tables():
             rows.append(row)
     tabs.append(
         table(
-            "Table 4. Stable founder firms rarely go bankrupt; neither group leaves the market detectably more often than its competitors or matches",
+            "Table 4. Share of founder firms, their competitors and their matches delisted or bankrupt, one to five years after the announcement",
             [
                 "Horizon",
                 "N",
@@ -5667,7 +5667,7 @@ def lh_tables():
             rows.append(row)
     tabs.append(
         table(
-            "Table 5. No operating gap at stable founder firms survives adjustment for the number of tests",
+            "Table 5. Profitability and revenue of founder firms against their competitors and matches, fiscal years +1 to +5",
             [
                 "Year",
                 "N, firms filing",
@@ -5712,14 +5712,14 @@ def lh_tables():
             ids += [k6, k6 + ".holm", k6 + ".firms", k6 + ".mde", k6 + ".mde_annual", ks, ks + ".holm"]
     tabs.append(
         table(
-            "Table 6. No portfolio bought after the news earns a detectable alpha",
+            "Table 6. Monthly alpha of portfolios that buy founder firms the day after the news, held one to five years",
             [
                 "Held for",
                 "N, months",
                 "Six-factor alpha a month (p)",
                 "Holm p",
                 "Firms held, mean",
-                "Smallest detectable, month (year)",
+                "Smallest alpha the test picks up, month (year)",
                 "Alpha over competitors (p)",
                 "Holm p",
             ],
@@ -5729,7 +5729,7 @@ def lh_tables():
             "bought (the close of trading day +1). The six-factor alpha is the intercept of its return over the risk-free "
             "rate on the five Fama-French factors and momentum. The alpha over competitors uses the founder firm's return "
             "minus its three closest competitors' mean. Newey-West errors, six lags; N counts months. Holm p adjusts across "
-            "the 16 alphas. The smallest detectable alpha is 2.8 standard errors (80% power at 5%); its yearly compound is in brackets.",
+            "the 16 alphas. The smallest alpha the test picks up is 2.8 standard errors (80% power at 5%); its yearly compound is in brackets.",
         )
     )
 

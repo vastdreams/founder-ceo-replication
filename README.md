@@ -1,4 +1,4 @@
-# Sacked: Sex, Fraud, and the Fate of Firms That Fire Their Founder CEO — replication package (v1.2)
+# Sacked: Sex, Fraud, and the Fate of Firms That Fire Their Founder CEO — replication package (v1.2.2)
 
 Abhishek Sehgal, FSE Research & Investments Pty Ltd, Sydney NSW 2000, Australia. ORCID 0009-0000-9424-4695.
 Working paper, December 2026. `paper.pdf` is the final two-column working paper.

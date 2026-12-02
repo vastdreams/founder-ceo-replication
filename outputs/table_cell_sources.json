@@ -18031,7 +18031,7 @@
    "field": "n"
   }
  ],
- "Table IA.29. Growth around a founder dismissal: against the industry, revenue growth to year +3 slows; against the competitor, no change is detectable": [
+ "Table IA.29. Growth around a founder dismissal, to fiscal years +3 and +5: revenue growth slows against the industry but not against the closest competitor": [
   {
    "row": "Revenue growth a year, to year +3",
    "col": "Against the competitor, median",
@@ -18249,7 +18249,7 @@
    "field": "n"
   }
  ],
- "Table IA.30. Growth after a scandal dismissal is not detectably weaker than after other dismissals": [
+ "Table IA.30. Growth after a scandal dismissal against growth after other dismissals, to fiscal years +3 and +5": [
   {
    "row": "Revenue growth a year, to year +3",
    "col": "Personal scandals, median",
@@ -27477,7 +27477,7 @@
    "field": "value"
   }
  ],
- "Table 3. No benchmark shows a detectable gap at stable founder firms one to five years after the announcement": [
+ "Table 3. Median return gap of founder firms to each benchmark, one to five years after the announcement": [
   {
    "row": "S&P 500",
    "col": "1 year",
@@ -30025,7 +30025,7 @@
    "field": "p"
   }
  ],
- "Table 4. Stable founder firms rarely go bankrupt; neither group leaves the market detectably more often than its competitors or matches": [
+ "Table 4. Share of founder firms, their competitors and their matches delisted or bankrupt, one to five years after the announcement": [
   {
    "row": "1 year",
    "col": "N",
@@ -30595,7 +30595,7 @@
    "field": "value"
   }
  ],
- "Table 5. No operating gap at stable founder firms survives adjustment for the number of tests": [
+ "Table 5. Profitability and revenue of founder firms against their competitors and matches, fiscal years +1 to +5": [
   {
    "row": "Fiscal year +1",
    "col": "N, firms filing",
@@ -31237,7 +31237,7 @@
    "field": "p"
   }
  ],
- "Table 6. No portfolio bought after the news earns a detectable alpha": [
+ "Table 6. Monthly alpha of portfolios that buy founder firms the day after the news, held one to five years": [
   {
    "row": "12 months",
    "col": "N, months",
@@ -31280,7 +31280,7 @@
   },
   {
    "row": "12 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "5.34%",
    "file": "founder_horizons_stats.json",
    "key": "lh.all.cal.ff6.12m.mde",
@@ -31288,7 +31288,7 @@
   },
   {
    "row": "12 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "86.7%",
    "file": "founder_horizons_stats.json",
    "key": "lh.all.cal.ff6.12m.mde_annual",
@@ -31360,7 +31360,7 @@
   },
   {
    "row": "24 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "2.31%",
    "file": "founder_horizons_stats.json",
    "key": "lh.all.cal.ff6.24m.mde",
@@ -31368,7 +31368,7 @@
   },
   {
    "row": "24 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "31.5%",
    "file": "founder_horizons_stats.json",
    "key": "lh.all.cal.ff6.24m.mde_annual",
@@ -31440,7 +31440,7 @@
   },
   {
    "row": "36 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "1.91%",
    "file": "founder_horizons_stats.json",
    "key": "lh.all.cal.ff6.36m.mde",
@@ -31448,7 +31448,7 @@
   },
   {
    "row": "36 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "25.5%",
    "file": "founder_close_checks_stats.json",
    "key": "lh.close.ex9902.notstable.ind.m36.median",
@@ -31520,7 +31520,7 @@
   },
   {
    "row": "60 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "1.69%",
    "file": "founder_horizons_stats.json",
    "key": "lh.all.cal.ff6.60m.mde",
@@ -31528,7 +31528,7 @@
   },
   {
    "row": "60 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "22.2%",
    "file": "founder_horizons_checks_stats.json",
    "key": "lh.diff.surv.m24.gone",
@@ -31600,7 +31600,7 @@
   },
   {
    "row": "12 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "2.89%",
    "file": "founder_close_checks_stats.json",
    "key": "lh.close.ex0709.all.indmed.m24.median",
@@ -31608,7 +31608,7 @@
   },
   {
    "row": "12 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "40.8%",
    "file": "founder_horizons_stats.json",
    "key": "lh.loose.sp.m60.gap.mean.ci_low",
@@ -31680,7 +31680,7 @@
   },
   {
    "row": "24 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "1.87%",
    "file": "founder_horizons_stats.json",
    "key": "lh.loose.roa.m12.gap.median",
@@ -31688,7 +31688,7 @@
   },
   {
    "row": "24 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "24.9%",
    "file": "founder_horizons_stats.json",
    "key": "lh.loose.char.m36.gap.mean.ci_low",
@@ -31760,7 +31760,7 @@
   },
   {
    "row": "36 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "1.63%",
    "file": "founder_horizons_stats.json",
    "key": "lh.pushed_stable.wd.ind.m24.gap.mean",
@@ -31768,7 +31768,7 @@
   },
   {
    "row": "36 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "21.4%",
    "file": "founder_horizons_stats.json",
    "key": "lh.ge1bn.ind.m12.gap.mean",
@@ -31840,7 +31840,7 @@
   },
   {
    "row": "60 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "1.53%",
    "file": "founder_horizons_stats.json",
    "key": "lh.stable.cal.ff6.60m.mde",
@@ -31848,7 +31848,7 @@
   },
   {
    "row": "60 months",
-   "col": "Smallest detectable, month (year)",
+   "col": "Smallest alpha the test picks up, month (year)",
    "printed": "20.0%",
    "file": "founder_horizons_stats.json",
    "key": "lh.ge1bn.surv.m36.gone",

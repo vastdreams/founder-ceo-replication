@@ -1,7 +1,7 @@
 {
  "label": "Sacked: Sex, Fraud, and the Fate of Firms That Fire Their Founder CEO",
  "engine_version": "founder_ceo_exits 2.0",
- "generated_at": "2026-12-01T14:01:01.057585+00:00",
+ "generated_at": "2026-12-02T19:38:22.346479+00:00",
  "source_files": {
   "outputs/alpha_stats.json": "c4aca1935207389d",
   "outputs/board_stats.json": "08b8403400aef001",
@@ -186797,7 +186797,7 @@
    ],
    "tables": [
     {
-     "title": "Table IA.29. Growth around a founder dismissal: against the industry, revenue growth to year +3 slows; against the competitor, no change is detectable",
+     "title": "Table IA.29. Growth around a founder dismissal, to fiscal years +3 and +5: revenue growth slows against the industry but not against the closest competitor",
      "columns": [
       "Outcome and horizon",
       "Against the competitor, median",
@@ -186858,7 +186858,7 @@
      "notes": "Founder dismissals for any reason but fraud. The firm's change from before the dismissal (fiscal years -3 to -1) to after it, minus the same change at its matched competitor or at its industry's median firm, in percentage points; growth is a year. Failed firms at −100%: firms that went bankrupt, or that a regulator delisted, stay in. p: Wilcoxon signed-rank, unadjusted. N: firms against the competitor; against the industry. Table IA.31 gives every outcome and Table IA.36 the means."
     },
     {
-     "title": "Table IA.30. Growth after a scandal dismissal is not detectably weaker than after other dismissals",
+     "title": "Table IA.30. Growth after a scandal dismissal against growth after other dismissals, to fiscal years +3 and +5",
      "columns": [
       "Outcome and horizon",
       "Personal scandals, median",
@@ -445796,7 +445796,7 @@
      "notes": "Stable: market value of at least $1 billion and revenue of at least $250 million in the fiscal year before the announcement (t-1, 2023 dollars), and a first share price at least five years before it. The loose rule asks for $500 million, $100 million and three years. Market value, revenue and years listed are medians. The last two columns are medians over trading days -30 to +1 (percent) and -282 to -31 (percentage points), with Wilcoxon p in brackets. Four founder firms lack the fundamentals to be placed in a stability group."
     },
     {
-     "title": "Table 3. No benchmark shows a detectable gap at stable founder firms one to five years after the announcement",
+     "title": "Table 3. Median return gap of founder firms to each benchmark, one to five years after the announcement",
      "columns": [
       "Benchmark",
       "1 year",
@@ -446266,7 +446266,7 @@
      "notes": "Median buy-and-hold gap in percentage points from the close of trading day +1, as in Table 3; N counts firms against the S&P 500. The loose rule asks for $500 million in market value, $100 million in revenue and three years listed. Five years in the price file: the stable firms without the 5 that pass the listing rule only because their first price is the price file's first day. The difference row gives the stable firms' median gap minus the other founder firms' (N counts both). Clearly forced out: the founders the case check found pushed. p in brackets: Wilcoxon signed-rank, or Mann-Whitney U for the difference, unadjusted."
     },
     {
-     "title": "Table 4. Stable founder firms rarely go bankrupt; neither group leaves the market detectably more often than its competitors or matches",
+     "title": "Table 4. Share of founder firms, their competitors and their matches delisted or bankrupt, one to five years after the announcement",
      "columns": [
       "Horizon",
       "N",
@@ -446456,7 +446456,7 @@
      "notes": "Share of firms whose stock left the price file within the horizon, from the close of trading day +1, by the corporate action recorded around the last price (bankruptcy or liquidation; takeover; the rest is other); bankruptcy is dated by the last price, not the filing. Competitors delisted is the mean share among each firm's three closest competitors. The column before it is the founder firms' own share on the same firms. The paired t test of the firm's indicator minus its benchmark's gives the p in brackets. N counts firms followed for the horizon; the firms with competitors need three competitors at the start, not five years of their returns, so both can exceed the N of Table 3."
     },
     {
-     "title": "Table 5. No operating gap at stable founder firms survives adjustment for the number of tests",
+     "title": "Table 5. Profitability and revenue of founder firms against their competitors and matches, fiscal years +1 to +5",
      "columns": [
       "Year",
       "N, firms filing",
@@ -446611,14 +446611,14 @@
      "notes": "ROA is EBITDA over total assets; its change from fiscal year -1 is in percentage points: the founder firm's median, and its median gap to the mean of its three closest competitors and to its match. Revenue against competitors compares revenue growth since fiscal year -1: -20% means the founder firm's revenue ended 20% below the level its competitors' growth would imply. Medians with Wilcoxon p in brackets. Firms still filing only; Table 4 counts those that left. The competitor columns need three competitors at the start and average those still filing: in fiscal year +2, 13 stable firms. Across the 16 tests on stable firms, the smallest Holm-adjusted p is 0.523 (revenue against competitors, fiscal year +2)."
     },
     {
-     "title": "Table 6. No portfolio bought after the news earns a detectable alpha",
+     "title": "Table 6. Monthly alpha of portfolios that buy founder firms the day after the news, held one to five years",
      "columns": [
       "Held for",
       "N, months",
       "Six-factor alpha a month (p)",
       "Holm p",
       "Firms held, mean",
-      "Smallest detectable, month (year)",
+      "Smallest alpha the test picks up, month (year)",
       "Alpha over competitors (p)",
       "Holm p"
      ],
@@ -446782,7 +446782,7 @@
       "lh.stable.cal.spread.60m",
       "lh.stable.cal.spread.60m.holm"
      ],
-     "notes": "Each month the portfolio holds, equally weighted, every founder firm in months 1 to H after the month it was bought (the close of trading day +1). The six-factor alpha is the intercept of its return over the risk-free rate on the five Fama-French factors and momentum. The alpha over competitors uses the founder firm's return minus its three closest competitors' mean. Newey-West errors, six lags; N counts months. Holm p adjusts across the 16 alphas. The smallest detectable alpha is 2.8 standard errors (80% power at 5%); its yearly compound is in brackets."
+     "notes": "Each month the portfolio holds, equally weighted, every founder firm in months 1 to H after the month it was bought (the close of trading day +1). The six-factor alpha is the intercept of its return over the risk-free rate on the five Fama-French factors and momentum. The alpha over competitors uses the founder firm's return minus its three closest competitors' mean. Newey-West errors, six lags; N counts months. Holm p adjusts across the 16 alphas. The smallest alpha the test picks up is 2.8 standard errors (80% power at 5%); its yearly compound is in brackets."
     },
     {
      "title": "Table IA.41. Founder firms against normal firms: $100, means and the well-dated dismissals",

@@ -9,6 +9,7 @@ Placeholders:
   {{stat_id|n}}      its N with thousands separators
   {{stat_id|sig}}    "statistically significant" (p < 0.05) or "not statistically significant"
   {{stat_id|num}}    the bare number for a table cell, unit words dropped (D-48)
+  {{stat_id|absusd}} a dollar gap without its sign ("$-7" -> "$7"), for "ahead"/"behind" wording
   <!-- TABLES:X -->   every table of payload section X
   <!-- TABLE:7 -->     the table whose title starts "Table 7." ("IA.1" for "Table IA.1.")
 Inside a pipe table write "!" for "|" ({{stat_id!n}}), so the modifier is not read as a column break.
@@ -139,6 +140,8 @@ def _render(m):
         return s["formatted"].lstrip("-")
     if mod == "num":  # a bare number for a table cell: no unit words, sign kept
         return s["formatted"].replace(" percentage points", "").rstrip("%")
+    if mod == "absusd":  # a dollar gap printed without its sign ("$-7" -> "$7"); the sentence says ahead or behind
+        return s["formatted"].replace("$-", "$").lstrip("-")
     if mod == "pp":  # a gap between two returns, in percentage points, without its sign
         return s["formatted"].lstrip("-").rstrip("%") + " percentage points"
     return s["formatted"]

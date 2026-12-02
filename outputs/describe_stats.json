@@ -1,0 +1,340 @@
+{
+ "desc.forced.mcap.median": {
+  "value": 992865044.0,
+  "n": 1225
+ },
+ "desc.retired.mcap.median": {
+  "value": 1948156587.5,
+  "n": 2218
+ },
+ "desc.forced_founder.mcap.median": {
+  "value": 789975852.0,
+  "n": 69
+ },
+ "descdiff.forced_vs_retired.mcap.diff_median": {
+  "value": -955291543.5,
+  "n": 3443,
+  "p": 1.3790439807697814e-25
+ },
+ "desc.forced.roa.median": {
+  "value": 0.07712848923377624,
+  "n": 1225
+ },
+ "desc.retired.roa.median": {
+  "value": 0.12333828041634182,
+  "n": 2218
+ },
+ "desc.forced_founder.roa.median": {
+  "value": 0.06104670578693765,
+  "n": 69
+ },
+ "descdiff.forced_vs_retired.roa.diff_median": {
+  "value": -0.046209791182565574,
+  "n": 3443,
+  "p": 1.0882747151402512e-49
+ },
+ "desc.forced.salesg.median": {
+  "value": 0.0280518431377883,
+  "n": 1200
+ },
+ "desc.retired.salesg.median": {
+  "value": 0.06748982845631046,
+  "n": 2182
+ },
+ "desc.forced_founder.salesg.median": {
+  "value": 0.08436232515915743,
+  "n": 68
+ },
+ "descdiff.forced_vs_retired.salesg.diff_median": {
+  "value": -0.03943798531852216,
+  "n": 3382,
+  "p": 6.887785426644387e-11
+ },
+ "desc.forced.rnd.median": {
+  "value": 0.0,
+  "n": 1225
+ },
+ "desc.retired.rnd.median": {
+  "value": 0.0,
+  "n": 2218
+ },
+ "desc.forced_founder.rnd.median": {
+  "value": 0.0,
+  "n": 69
+ },
+ "descdiff.forced_vs_retired.rnd.diff_median": {
+  "value": 0.0,
+  "n": 3443,
+  "p": 0.09744203774425868
+ },
+ "desc.forced.capex.median": {
+  "value": 0.03207135724136057,
+  "n": 1225
+ },
+ "desc.retired.capex.median": {
+  "value": 0.035345214883798465,
+  "n": 2218
+ },
+ "desc.forced_founder.capex.median": {
+  "value": 0.037061302360685985,
+  "n": 69
+ },
+ "descdiff.forced_vs_retired.capex.diff_median": {
+  "value": -0.0032738576424378926,
+  "n": 3443,
+  "p": 4.9171296728791475e-05
+ },
+ "case.7398.car_m1p1": {
+  "value": 0.0967771911568257,
+  "n": 1
+ },
+ "case.7398.bhar_3y": {
+  "value": -0.23067883313642823,
+  "n": 1
+ },
+ "case.8761.car_m1p1": {
+  "value": 0.09571195084688497,
+  "n": 1
+ },
+ "case.8761.bhar_3y": {
+  "value": -0.9459637904099562,
+  "n": 1
+ },
+ "case.6350.car_m1p1": {
+  "value": 0.047297355998006066,
+  "n": 1
+ },
+ "case.6350.bhar_3y": {
+  "value": -1.1748122041898046,
+  "n": 1
+ },
+ "case.8370.car_m1p1": {
+  "value": -0.0911277288720887,
+  "n": 1
+ },
+ "case.8370.bhar_3y": {
+  "value": 0.5998763808759469,
+  "n": 1
+ },
+ "case.7961.car_m1p1": {
+  "value": 0.14852143278387575,
+  "n": 1
+ },
+ "case.7961.bhar_3y": {
+  "value": 0.12900328078639878,
+  "n": 1
+ },
+ "case.9469.car_m1p1": {
+  "value": -0.08366849604510436,
+  "n": 1
+ },
+ "case.9469.bhar_3y": {
+  "value": 0.14899514709235606,
+  "n": 1
+ },
+ "case.6523.car_m1p1": {
+  "value": -0.048543030548562245,
+  "n": 1
+ },
+ "case.6523.bhar_3y": {
+  "value": 0.07388412778014009,
+  "n": 1
+ },
+ "case.3135.car_m1p1": {
+  "value": 0.0015525666912592634,
+  "n": 1
+ },
+ "case.3135.bhar_3y": {
+  "value": -0.476702214326863,
+  "n": 1
+ },
+ "case.4161.car_m1p1": {
+  "value": 0.03758781448355707,
+  "n": 1
+ },
+ "case.4161.bhar_3y": {
+  "value": 0.5706083478286361,
+  "n": 1
+ },
+ "case.8710.car_m1p1": {
+  "value": 0.02687548298590653,
+  "n": 1
+ },
+ "case.8710.bhar_3y": {
+  "value": -0.3048244920590635,
+  "n": 1
+ },
+ "case.7706.car_m1p1": {
+  "value": -0.03882210463543705,
+  "n": 1
+ },
+ "case.7706.bhar_3y": {
+  "value": -0.11329766269460961,
+  "n": 1
+ },
+ "case.7861.car_m1p1": {
+  "value": -0.03769419964247271,
+  "n": 1
+ },
+ "case.7861.bhar_3y": {
+  "value": 0.02974433452913261,
+  "n": 1
+ },
+ "case.n_listed": {
+  "value": 12.0
+ },
+ "flow.forced_db": {
+  "value": 1785.0
+ },
+ "flow.forced_cik": {
+  "value": 1606.0
+ },
+ "flow.forced_priced": {
+  "value": 1427.0
+ },
+ "flow.forced_returns_all": {
+  "value": 1379.0
+ },
+ "flow.forced_criminal": {
+  "value": 123.0
+ },
+ "flow.forced_returns": {
+  "value": 1256.0
+ },
+ "flow.forced_dated": {
+  "value": 535.0
+ },
+ "flow.founder_model": {
+  "value": 194.0
+ },
+ "flow.founder_confirmed": {
+  "value": 153.0
+ },
+ "flow.founder_in_years": {
+  "value": 123.0
+ },
+ "flow.founder_returns": {
+  "value": 73.0
+ },
+ "flow.founder_dated": {
+  "value": 57.0
+ },
+ "hook.nvda.day_ret": {
+  "value": -0.04340067921487356,
+  "n": 1
+ },
+ "hook.nvda.since_board_statement": {
+  "value": -0.19117016716673796,
+  "n": 1
+ },
+ "_cases": [
+  {
+   "size_band": "Over $25 billion",
+   "event_id": 7398,
+   "company": "Yahoo",
+   "ceo": "Jerry Yang",
+   "year": 2008,
+   "dismissal": "performance",
+   "fate_5y": "still listed"
+  },
+  {
+   "size_band": "$10 to $25 billion",
+   "event_id": 8761,
+   "company": "Wynn Resorts",
+   "ceo": "Steve Wynn",
+   "year": 2018,
+   "dismissal": "legal or conduct",
+   "fate_5y": "still listed"
+  },
+  {
+   "size_band": "$10 to $25 billion",
+   "event_id": 6350,
+   "company": "Chesapeake Energy",
+   "ceo": "Aubrey McClendon",
+   "year": 2013,
+   "dismissal": "legal or conduct",
+   "fate_5y": "still listed"
+  },
+  {
+   "size_band": "$3 to $10 billion",
+   "event_id": 8370,
+   "company": "WWE",
+   "ceo": "Vince McMahon",
+   "year": 2022,
+   "dismissal": "legal or conduct",
+   "fate_5y": "under 5 years of data"
+  },
+  {
+   "size_band": "$3 to $10 billion",
+   "event_id": 7961,
+   "company": "Career Education",
+   "ceo": "John Larson",
+   "year": 2006,
+   "dismissal": "performance",
+   "fate_5y": "still listed"
+  },
+  {
+   "size_band": "$3 to $10 billion",
+   "event_id": 9469,
+   "company": "Acadia Healthcare",
+   "ceo": "Joey Jacobs",
+   "year": 2018,
+   "dismissal": "performance",
+   "fate_5y": "still listed"
+  },
+  {
+   "size_band": "$3 to $10 billion",
+   "event_id": 6523,
+   "company": "Papa Johns International",
+   "ceo": "John Schnatter",
+   "year": 2017,
+   "dismissal": "legal or conduct",
+   "fate_5y": "still listed"
+  },
+  {
+   "size_band": "$1 to $3 billion",
+   "event_id": 3135,
+   "company": "ICN Pharmaceuticals",
+   "ceo": "Milan Panic",
+   "year": 2002,
+   "dismissal": "performance",
+   "fate_5y": "still listed"
+  },
+  {
+   "size_band": "$1 to $3 billion",
+   "event_id": 4161,
+   "company": "Cypress Semiconductor",
+   "ceo": "Thurman John Rodgers",
+   "year": 2016,
+   "dismissal": "performance",
+   "fate_5y": "acquired"
+  },
+  {
+   "size_band": "$1 to $3 billion",
+   "event_id": 8710,
+   "company": "Jetblue Airways",
+   "ceo": "David Gary Neeleman",
+   "year": 2007,
+   "dismissal": "performance",
+   "fate_5y": "still listed"
+  },
+  {
+   "size_band": "$1 to $3 billion",
+   "event_id": 7706,
+   "company": "CarMax",
+   "ceo": "Austin Ligon",
+   "year": 2005,
+   "dismissal": "performance",
+   "fate_5y": "still listed"
+  },
+  {
+   "size_band": "$1 to $3 billion",
+   "event_id": 7861,
+   "company": "Edwards J D &",
+   "ceo": "Edward McVaney",
+   "year": 2002,
+   "dismissal": "performance",
+   "fate_5y": "acquired"
+  }
+ ]
+}

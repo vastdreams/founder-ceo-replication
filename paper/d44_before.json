@@ -1,0 +1,142 @@
+{
+ "_note": "D-44: statistics before the forced resignations joined the sample (snapshot of 24 Nov 2026, commit 8db99ae91 outputs); alpha rows from founder_alpha_stats.json of commit 2d49caa87 (pre-D-44 sample)",
+ "_alpha_keys": [
+  "fwdalpha.founder.d1.ew.ff6.12m",
+  "fwdalpha.founder.d1.ew.ff6.36m",
+  "fwd.founder.d1.sp.m12.gap.median",
+  "fwd.founder.d1.sp.m36.gap.median"
+ ],
+ "fa.n_kept": {
+  "value": 91.0,
+  "n": 91
+ },
+ "exit.forced_founder.bankruptcy_5y": {
+  "value": 0.15151515151515152,
+  "n": 66
+ },
+ "fg.founder.ind.rev.y3.median": {
+  "value": -0.07234907595915357,
+  "n": 44,
+  "p": 0.027649344073779503
+ },
+ "fg.founder.pr.rev.y3.median": {
+  "value": -0.005640606623271472,
+  "n": 30,
+  "p": 0.6701805889606476
+ },
+ "fv.founder.sp.slideann.ret.mean": {
+  "value": -0.13238927549496088,
+  "n": 70,
+  "p": 4.232505551838817e-05
+ },
+ "fv.founder.sp.slideann.ret.median": {
+  "value": -0.10624788923885764,
+  "n": 70,
+  "p": 3.2108009397545565e-05
+ },
+ "fv.founder.sp.slideann.usd.median": {
+  "value": -45.56275336556904,
+  "n": 68,
+  "p": 0.005231353515988662
+ },
+ "fv.founder.sp.slideann.ret.count": {
+  "value": 70.0,
+  "n": 70
+ },
+ "fv.founder.ind.slideann.ret.mean": {
+  "value": -0.12498748675670227,
+  "n": 66,
+  "p": 4.7076341076908526e-05
+ },
+ "fv.founder.ind.slideann.ret.median": {
+  "value": -0.0931682145031614,
+  "n": 66,
+  "p": 7.181458731641398e-05
+ },
+ "fv.founder.ind.slideann.usd.median": {
+  "value": -39.56921613548735,
+  "n": 66,
+  "p": 0.005091711570500062
+ },
+ "fv.founder.ind.slideann.ret.count": {
+  "value": 66.0,
+  "n": 66
+ },
+ "fv.founder.pr3.slideann.ret.mean": {
+  "value": -0.1116544598835406,
+  "n": 44,
+  "p": 0.0055641928214303265
+ },
+ "fv.founder.pr3.slideann.ret.median": {
+  "value": -0.07761807518719793,
+  "n": 44,
+  "p": 0.00911552652132741
+ },
+ "fv.founder.pr3.slideann.usd.median": {
+  "value": -31.30964972620668,
+  "n": 44,
+  "p": 0.1117467520007267
+ },
+ "fv.founder.pr3.slideann.ret.count": {
+  "value": 44.0,
+  "n": 44
+ },
+ "fv.founder.roa.slideann.ret.mean": {
+  "value": -0.0925398367404211,
+  "n": 63,
+  "p": 0.017324274772314997
+ },
+ "fv.founder.roa.slideann.ret.median": {
+  "value": -0.028025956956392317,
+  "n": 63,
+  "p": 0.04342482148772529
+ },
+ "fv.founder.roa.slideann.usd.median": {
+  "value": -9.293056255682854,
+  "n": 63,
+  "p": 0.06553338784004727
+ },
+ "fv.founder.roa.slideann.ret.count": {
+  "value": 63.0,
+  "n": 63
+ },
+ "fv.founder.pr.slideann.ret.mean": {
+  "value": -0.039456441220036526,
+  "n": 63,
+  "p": 0.2953666017035338
+ },
+ "fv.founder.pr.slideann.ret.median": {
+  "value": 0.012017699019049144,
+  "n": 63,
+  "p": 0.7789479737104802
+ },
+ "fv.founder.pr.slideann.usd.median": {
+  "value": 3.14859221364328,
+  "n": 63,
+  "p": 0.8748820192277265
+ },
+ "fv.founder.pr.slideann.ret.count": {
+  "value": 63.0,
+  "n": 63
+ },
+ "fwdalpha.founder.d1.ew.ff6.12m": {
+  "value": 0.026750938690914904,
+  "n": 235,
+  "p": 0.206826295814309
+ },
+ "fwdalpha.founder.d1.ew.ff6.36m": {
+  "value": 0.006712618446503494,
+  "n": 291,
+  "p": 0.4201730627363618
+ },
+ "fwd.founder.d1.sp.m12.gap.median": {
+  "value": -0.024441283837942085,
+  "n": 54,
+  "p": 0.9896953464727177
+ },
+ "fwd.founder.d1.sp.m36.gap.median": {
+  "value": -0.16821360102072203,
+  "n": 53,
+  "p": 0.3457732704582924
+ }
+}

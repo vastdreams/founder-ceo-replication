@@ -1,0 +1,80 @@
+item,event_id,task,company,year,first,coder_A,coder_B,coder_C
+1,8793,reason,IPAYMENT INC,2010,strategy_or_power_dispute,other_personal_conduct,financial_misconduct,other_personal_conduct
+2,7734,founder,TAKE-TWO INTERACTIVE SFTWR,2000,yes,yes,yes,yes
+3,7344,reason,IMPATH INC,2002,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+4,7364,founder,VERTRO INC,2006,yes,yes,yes,yes
+5,4552,reason,ADVANCED MARKETING SERVICES,2002,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+6,5306,founder,OPUS BANK,2017,yes,yes,yes,yes
+7,2371,founder,MICRON TECHNOLOGY INC,1994,yes,yes,yes,yes
+8,7452,founder,SUNRISE SENIOR LIVING INC,2008,yes,yes,yes,yes
+9,3455,reason,SYMBOL TECHNOLOGIES,2002,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+10,6702,founder,VIAVI SOLUTIONS INC,2003,yes,yes,yes,yes
+11,8045,founder,AXT INC,2003,yes,yes,yes,yes
+12,6988,founder,SPORTS AUTHORITY INC-OLD,1998,yes,yes,yes,yes
+13,1713,reason,HP INC,2010,financial_misconduct,financial_misconduct,financial_misconduct,relationship_other
+14,5365,founder,DIPLOMAT PHARMACY INC,2017,yes,yes,yes,yes
+15,8966,reason,DIAMOND FOODS INC,2012,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+16,1349,reason,FANNIE MAE,2018,retirement_or_health,unclear,unclear,relationship_other
+17,5471,founder,TRUEBLUE INC,1999,yes,yes,yes,yes
+18,9190,founder,REX ENERGY CORP,2009,no,yes,yes,yes
+19,7715,founder,NEOMAGIC CORP,2004,yes,yes,yes,yes
+20,1869,reason,INTERFACE INC,2019,other_personal_conduct,other_personal_conduct,other_personal_conduct,other_personal_conduct
+21,4759,reason,MGM RESORTS INTERNATIONAL,2008,other_personal_conduct,retirement_or_health,other_personal_conduct,other_personal_conduct
+22,8746,reason,RED ROBIN GOURMET BURGERS,2005,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+23,9780,reason,OPTIMIZERX CORP,2013,unclear,unclear,unclear,unclear
+24,9406,founder,SAGENT PHARMACEUTICALS INC,2014,yes,yes,yes,yes
+25,5006,reason,CIRRUS LOGIC INC,2006,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+26,5212,founder,SIRIUSPOINT LTD,2016,yes,yes,no,yes
+27,4632,founder,INACOM CORP,1998,no,yes,yes,yes
+28,4070,founder,NOVELL INC,1993,no,no,no,no
+29,7572,reason,NAVIGANT CONSULTING INC,1999,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+30,5884,reason,HORACE MANN EDUCATORS CORP,2010,personal_crime,personal_crime,retirement_or_health,personal_crime
+31,7578,reason,LASON INC,1999,performance,financial_misconduct,financial_misconduct,financial_misconduct
+32,7344,founder,IMPATH INC,2002,yes,no,yes,no
+33,5063,reason,DIGI INTERNATIONAL INC,1996,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+34,6209,reason,KEMET CORP,2018,relationship_with_employee,relationship_with_employee,relationship_with_employee,relationship_with_employee
+35,5182,founder,FIRST NBC BANK HOLDING CO,2015,yes,yes,yes,yes
+36,9750,founder,APOLLO MEDICAL HOLDING INC,2018,yes,yes,yes,yes
+37,8262,founder,DITECH NETWORKS INC,2010,no,no,yes,no
+38,7561,founder,EDGEWATER TECHNOLOGY INC,2001,yes,yes,yes,yes
+39,6659,reason,MERCURY INTERACTIVE CORP,2005,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+40,8474,founder,FRONTIER COMMUNICATIONS CORP,2004,no,no,no,no
+41,6304,reason,GULFPORT ENERGY CORP,2018,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+42,3311,reason,SOUTHWEST AIRLINES,2004,unclear,retirement_or_health,retirement_or_health,retirement_or_health
+43,6987,founder,FAMILY GOLF CENTERS INC,1999,yes,yes,yes,yes
+44,3135,founder,VALEANT PHARMACEUTICALS -OLD,2001,yes,yes,yes,yes
+45,8257,reason,F5 NETWORKS INC,2015,other_personal_conduct,other_personal_conduct,other_personal_conduct,other_personal_conduct
+46,7394,reason,SAPIENT CORP,2006,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+47,3712,reason,UNITEDHEALTH GROUP INC,2006,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+48,1471,founder,FRANKLIN RESOURCES INC,2003,no,no,no,no
+49,8782,founder,TEXAS CAPITAL BANCSHARES INC,2019,yes,yes,yes,yes
+50,307,reason,AUTOMATIC DATA PROCESSING,2011,personal_crime,personal_crime,personal_crime,personal_crime
+51,7327,founder,LCA VISION INC,2005,yes,yes,yes,yes
+52,5478,founder,HCA HEALTHCARE INC,1997,yes,yes,yes,yes
+53,8289,reason,JUNIPER NETWORKS INC,2014,performance,other_personal_conduct,other_personal_conduct,other_personal_conduct
+54,120,reason,AMDAHL CORP,1995,unclear,unclear,unclear,performance
+55,7990,reason,WADDELL&REED FINL INC -CL A,2004,unclear,legal_or_regulatory,financial_misconduct,legal_or_regulatory
+56,9699,founder,CARA THERAPEUTICS INC,2021,yes,yes,yes,yes
+57,10065,reason,TRIDENT MICROSYSTEMS INC,2005,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+58,8592,founder,NORTHERN OIL & GAS INC,2016,yes,yes,yes,yes
+59,7665,reason,IGATE CORP,2013,relationship_with_employee,relationship_with_employee,other_sexual_misconduct,relationship_with_employee
+60,5774,founder,PROGRESS SOFTWARE CORP,2008,yes,yes,yes,yes
+61,7657,founder,MONSTER WORLDWIDE INC,2006,yes,yes,yes,yes
+62,6352,reason,CREE INC,2001,unclear,unclear,financial_misconduct,unclear
+63,327,reason,BAKER HUGHES INC,1999,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+64,7562,founder,EDGEWATER TECHNOLOGY INC,2016,yes,yes,no,yes
+65,6969,founder,ASPEN TECHNOLOGY INC,2002,yes,yes,yes,yes
+66,49,reason,WORLDCOM INC,2001,financial_misconduct,financial_misconduct,financial_misconduct,performance
+67,6408,founder,WALL DATA INC,1998,yes,yes,yes,yes
+68,4283,reason,ASCENTIAL SOFTWARE CORP,1996,financial_misconduct,financial_misconduct,financial_misconduct,performance
+69,8728,reason,FAIRPOINT COMMUNICATIONS INC,2010,performance,performance,performance,performance
+70,7116,founder,KLX ENERGY SERVS HLDNG,2019,yes,yes,unclear,yes
+71,10421,reason,ENCOMPASS HEALTH CORP,2002,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct
+72,1041,reason,DANA INC,2008,pay_or_perks,unclear,pay_or_perks,performance
+73,1053,founder,DATASCOPE CORP,2008,yes,yes,yes,yes
+74,1354,reason,FEDERAL SIGNAL CORP,2003,unclear,retirement_or_health,legal_or_regulatory,retirement_or_health
+75,796,founder,CIRCON CORP,1997,yes,yes,no,no
+76,498,reason,BOEING CO,2004,relationship_with_employee,relationship_with_employee,relationship_with_employee,relationship_with_employee
+77,653,founder,CONSTELLATION BRANDS -CL A,2006,no,no,no,no
+78,8820,reason,XPERI CORPORATION,2013,activist_or_shareholder_pressure,activist_or_shareholder_pressure,activist_or_shareholder_pressure,activist_or_shareholder_pressure
+79,9386,reason,TANGOE INC,2014,financial_misconduct,financial_misconduct,financial_misconduct,financial_misconduct

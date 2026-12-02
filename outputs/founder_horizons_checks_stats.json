@@ -1,0 +1,306 @@
+{
+ "lh.strict.by_assumption.n": {
+  "value": 5.0,
+  "n": 27
+ },
+ "lh.bucket.strict.n": {
+  "value": 22.0,
+  "n": 22
+ },
+ "lh.strict.sp.m12.gap.n": {
+  "value": 22.0,
+  "n": 22
+ },
+ "lh.strict.sp.m12.gap.median": {
+  "value": 0.0850009232745087,
+  "n": 22,
+  "p": 0.5235109329223633
+ },
+ "lh.diff.sp.m12.gap.median": {
+  "value": 0.2811320592077043,
+  "n": 69,
+  "p": 0.06787511860782333
+ },
+ "lh.strict.sp.m24.gap.n": {
+  "value": 22.0,
+  "n": 22
+ },
+ "lh.strict.sp.m24.gap.median": {
+  "value": 0.026684084584360224,
+  "n": 22,
+  "p": 0.8237285614013672
+ },
+ "lh.diff.sp.m24.gap.median": {
+  "value": 0.2039100725168359,
+  "n": 69,
+  "p": 0.22118962792630747
+ },
+ "lh.strict.sp.m36.gap.n": {
+  "value": 22.0,
+  "n": 22
+ },
+ "lh.strict.sp.m36.gap.median": {
+  "value": -0.13394505789689298,
+  "n": 22,
+  "p": 0.3880448341369629
+ },
+ "lh.diff.sp.m36.gap.median": {
+  "value": 0.44554517538671357,
+  "n": 68,
+  "p": 0.21005746632032463
+ },
+ "lh.strict.sp.m60.gap.n": {
+  "value": 21.0,
+  "n": 21
+ },
+ "lh.strict.sp.m60.gap.median": {
+  "value": -0.5336911000916147,
+  "n": 21,
+  "p": 0.5167608261108398
+ },
+ "lh.diff.sp.m60.gap.median": {
+  "value": 0.4916924180706847,
+  "n": 65,
+  "p": 0.36606712151006926
+ },
+ "lh.strict.ind.m12.gap.n": {
+  "value": 22.0,
+  "n": 22
+ },
+ "lh.strict.ind.m12.gap.median": {
+  "value": -0.010841794641687802,
+  "n": 22,
+  "p": 0.9239659309387207
+ },
+ "lh.diff.ind.m12.gap.median": {
+  "value": 0.14716982720003088,
+  "n": 69,
+  "p": 0.10859911133352432
+ },
+ "lh.strict.ind.m24.gap.n": {
+  "value": 22.0,
+  "n": 22
+ },
+ "lh.strict.ind.m24.gap.median": {
+  "value": 0.013329828103127633,
+  "n": 22,
+  "p": 0.7502379417419434
+ },
+ "lh.diff.ind.m24.gap.median": {
+  "value": 0.31901879357872825,
+  "n": 69,
+  "p": 0.09818799215891126
+ },
+ "lh.strict.ind.m36.gap.n": {
+  "value": 22.0,
+  "n": 22
+ },
+ "lh.strict.ind.m36.gap.median": {
+  "value": -0.2229837628781222,
+  "n": 22,
+  "p": 0.30530881881713867
+ },
+ "lh.diff.ind.m36.gap.median": {
+  "value": 0.3543891945683891,
+  "n": 68,
+  "p": 0.16797240872177477
+ },
+ "lh.strict.ind.m60.gap.n": {
+  "value": 21.0,
+  "n": 21
+ },
+ "lh.strict.ind.m60.gap.median": {
+  "value": -0.5775071727343541,
+  "n": 21,
+  "p": 0.5167608261108398
+ },
+ "lh.diff.ind.m60.gap.median": {
+  "value": 0.5270766601079141,
+  "n": 65,
+  "p": 0.034943049121213134
+ },
+ "lh.strict.pr3.m12.gap.n": {
+  "value": 13.0,
+  "n": 13
+ },
+ "lh.strict.pr3.m12.gap.median": {
+  "value": 0.01761605430525548,
+  "n": 13,
+  "p": 0.786865234375
+ },
+ "lh.diff.pr3.m12.gap.median": {
+  "value": 0.05826861245131376,
+  "n": 44,
+  "p": 0.9605058897332244
+ },
+ "lh.strict.pr3.m24.gap.n": {
+  "value": 13.0,
+  "n": 13
+ },
+ "lh.strict.pr3.m24.gap.median": {
+  "value": 0.0793246199938295,
+  "n": 13,
+  "p": 0.786865234375
+ },
+ "lh.diff.pr3.m24.gap.median": {
+  "value": 0.0793246199938295,
+  "n": 44,
+  "p": 0.88190378106938
+ },
+ "lh.strict.pr3.m36.gap.n": {
+  "value": 13.0,
+  "n": 13
+ },
+ "lh.strict.pr3.m36.gap.median": {
+  "value": -0.27620208074804736,
+  "n": 13,
+  "p": 0.414306640625
+ },
+ "lh.diff.pr3.m36.gap.median": {
+  "value": -0.10699333041148337,
+  "n": 43,
+  "p": 0.868443936316295
+ },
+ "lh.strict.pr3.m60.gap.n": {
+  "value": 13.0,
+  "n": 13
+ },
+ "lh.strict.pr3.m60.gap.median": {
+  "value": -0.22278037534611692,
+  "n": 13,
+  "p": 0.635498046875
+ },
+ "lh.diff.pr3.m60.gap.median": {
+  "value": 0.40052875780161534,
+  "n": 41,
+  "p": 0.32318652497315903
+ },
+ "lh.strict.char.m12.gap.n": {
+  "value": 21.0,
+  "n": 21
+ },
+ "lh.strict.char.m12.gap.median": {
+  "value": 0.028272997382745135,
+  "n": 21,
+  "p": 0.945744514465332
+ },
+ "lh.diff.char.m12.gap.median": {
+  "value": -0.03060582761212416,
+  "n": 65,
+  "p": 0.9732946276990959
+ },
+ "lh.strict.char.m24.gap.n": {
+  "value": 21.0,
+  "n": 21
+ },
+ "lh.strict.char.m24.gap.median": {
+  "value": -0.03730004533950426,
+  "n": 21,
+  "p": 0.6091489791870117
+ },
+ "lh.diff.char.m24.gap.median": {
+  "value": -0.16137370326435307,
+  "n": 65,
+  "p": 0.42560202420786586
+ },
+ "lh.strict.char.m36.gap.n": {
+  "value": 21.0,
+  "n": 21
+ },
+ "lh.strict.char.m36.gap.median": {
+  "value": -0.055191272573320016,
+  "n": 21,
+  "p": 0.27221012115478516
+ },
+ "lh.diff.char.m36.gap.median": {
+  "value": -0.2695973686131753,
+  "n": 64,
+  "p": 0.25369904484247785
+ },
+ "lh.strict.char.m60.gap.n": {
+  "value": 20.0,
+  "n": 20
+ },
+ "lh.strict.char.m60.gap.median": {
+  "value": -0.395983824789278,
+  "n": 20,
+  "p": 0.38837623596191406
+ },
+ "lh.diff.char.m60.gap.median": {
+  "value": -0.3311391353391061,
+  "n": 61,
+  "p": 0.5235290451686408
+ },
+ "lh.diff.surv.m12.gone": {
+  "value": -0.14285714285714285,
+  "n": 69,
+  "p": 0.074513216294718
+ },
+ "lh.diff.surv.m12.bankrupt": {
+  "value": -0.09523809523809523,
+  "n": 69,
+  "p": 0.14977426284064452
+ },
+ "lh.diff.surv.m24.gone": {
+  "value": -0.2222222222222222,
+  "n": 69,
+  "p": 0.04688793742825264
+ },
+ "lh.diff.surv.m24.bankrupt": {
+  "value": -0.19047619047619047,
+  "n": 69,
+  "p": 0.01884212078188981
+ },
+ "lh.diff.surv.m36.gone": {
+  "value": -0.20505871725383923,
+  "n": 68,
+  "p": 0.10769217426502187
+ },
+ "lh.diff.surv.m36.bankrupt": {
+  "value": -0.15808491418247517,
+  "n": 68,
+  "p": 0.07617767287560759
+ },
+ "lh.diff.surv.m60.gone": {
+  "value": -0.19230769230769235,
+  "n": 65,
+  "p": 0.19275676966037214
+ },
+ "lh.diff.surv.m60.bankrupt": {
+  "value": -0.16666666666666666,
+  "n": 65,
+  "p": 0.07392104808497973
+ },
+ "_by_assumption_cases": [
+  {
+   "event_id": "3135",
+   "coname": "VALEANT PHARMACEUTICALS -OLD",
+   "day0": "2002-06-12",
+   "years_listed": "4.446269678302532"
+  },
+  {
+   "event_id": "5688",
+   "coname": "WISCONSIN CENTRAL TRANSPORTN",
+   "day0": "1998-12-31",
+   "years_listed": "0.999315537303217"
+  },
+  {
+   "event_id": "5723",
+   "coname": "AES CORP",
+   "day0": "2002-06-18",
+   "years_listed": "4.462696783025325"
+  },
+  {
+   "event_id": "6881",
+   "coname": "PSS WORLD MEDICAL INC",
+   "day0": "2000-10-03",
+   "years_listed": "2.757015742642026"
+  },
+  {
+   "event_id": "7861",
+   "coname": "EDWARDS J D & CO",
+   "day0": "2002-01-04",
+   "years_listed": "4.010951403148528"
+  }
+ ]
+}

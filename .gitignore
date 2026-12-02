@@ -1,0 +1,25 @@
+# Never committed: logs, drafts, scratch work, licensed or per-firm data, secrets.
+*.log
+logs/
+log/
+drafts/
+draft*/
+*.draft
+previous*/
+superseded*/
+archive/
+scratch/
+tmp/
+notes/
+analysis/out/
+data/
+*.parquet
+*.parquet.gz
+*.csv.gz
+.env
+*.key
+*.pem
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/

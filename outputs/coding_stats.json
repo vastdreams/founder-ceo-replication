@@ -1,0 +1,23 @@
+{
+ "b.founders_reviewed": {
+  "value": 198.0
+ },
+ "b.founders_confirmed": {
+  "value": 151.0
+ },
+ "b.founders_added": {
+  "value": 2.0
+ },
+ "b.founders_rejected": {
+  "value": 43.0
+ },
+ "b.model_founder_codes": {
+  "value": 194.0
+ },
+ "b.model_error_rate": {
+  "value": 0.22164948453608246
+ },
+ "b.forced_founders_all_years": {
+  "value": 140.0
+ }
+}

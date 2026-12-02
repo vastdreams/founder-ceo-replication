@@ -1,0 +1,46 @@
+{
+ "car.conduct.mm_m1p1.mean": {
+  "value": -0.02475251494415045,
+  "n": 40
+ },
+ "car.criminal.mm_m1p1.mean": {
+  "value": -0.07060867344237994,
+  "n": 58
+ },
+ "exit.forced.bankruptcy_5y": {
+  "value": 0.12,
+  "n": 1200
+ },
+ "exit.retired.bankruptcy_5y": {
+  "value": 0.02612282309807516,
+  "n": 2182
+ },
+ "fv.founder.ind.slideann.ret.mean": {
+  "value": -0.11280372270233756,
+  "n": 69
+ },
+ "fv.founder.pr.slideann.ret.mean": {
+  "value": -0.0377527629938264,
+  "n": 66
+ },
+ "fv.founder.pr3.slideann.ret.mean": {
+  "value": -0.10170763462835171,
+  "n": 46
+ },
+ "fv.founder.roa.slideann.ret.mean": {
+  "value": -0.09076192122145832,
+  "n": 66
+ },
+ "fv.founder.sp.slideann.ret.mean": {
+  "value": -0.12028328152567501,
+  "n": 73
+ },
+ "fvinv.founder.firm_pr3.d1.median": {
+  "value": 91.65655891488731,
+  "n": 46
+ },
+ "fvinv.founder.pr3.d1.median": {
+  "value": 102.63759305487129,
+  "n": 46
+ }
+}
